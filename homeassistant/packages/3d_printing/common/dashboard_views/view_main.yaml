@@ -221,12 +221,7 @@ sections:
           live:
             enabled: false
           cameras:
-            enabled: true
-            style:
-              background: rgba(0, 0, 0, 0.48)
-              border: 1px solid rgba(255, 255, 255, 0.24)
-              border-radius: 10px
-              color: var(--primary-text-color)
+            enabled: false
           substreams:
             enabled: false
           clips:
@@ -252,6 +247,10 @@ sections:
         controls:
           builtin: true
           wheel: true
+          next_previous:
+            style: icons
+          thumbnails:
+            mode: none
         display: {}
       media_gallery:
         controls:
