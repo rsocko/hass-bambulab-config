@@ -15,6 +15,11 @@
       - sensor.ntk_ryansoffice_3dprinter_current_stage
     to: printing
   conditions:
+  - condition: template
+    value_template: >-
+      {{ states('sensor.spoolman_health') | lower
+           not in ['unknown', 'unavailable', 'none', '']
+         and state_attr('sensor.spoolman_filament_totals', 'available') is true }}
   - condition: and
     conditions:
       - condition: state
