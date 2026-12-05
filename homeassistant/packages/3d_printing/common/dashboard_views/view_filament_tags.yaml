@@ -25,8 +25,7 @@ cards:
     icon: ''
     name: "${ has_spool ? '' : 'No spool selected' }"
     show_icon: true
-    show_attribute: false
-    show_state: false
+    state_content: []
     tap_action:
       action: "${ has_spool ? 'more-info' : 'none' }"
     scrolling_effect: true
@@ -62,13 +61,13 @@ cards:
           show_background: true
           state_background: false
           show_icon: true
-          show_state: ${ has_spool }
+          state_content: "${ has_spool ? 'state' : '' }"
         - entity: ${selected_entity}
           icon: mdi:weight-gram
           tap_action:
             action: "${ has_spool ? 'more-info' : 'none' }"
           state_background: false
-          show_state: ${ has_spool }
+          state_content: "${ has_spool ? 'state' : '' }"
 - type: custom:config-template-card
   entities:
     - sensor.selected_spool
@@ -94,7 +93,6 @@ cards:
           name: AMS
           show_name: true
           icon: fas:arrow-right-to-bracket
-          show_state: false
           state_background: false
         - tap_action:
             action: "${ spool_id ? 'perform-action' : 'none' }"
@@ -106,7 +104,6 @@ cards:
           name: AMS 2
           show_name: true
           icon: fas:arrow-right-to-bracket
-          show_state: false
           state_background: false
         - tap_action:
             action: "${ spool_id ? 'perform-action' : 'none' }"
@@ -118,7 +115,6 @@ cards:
           name: Ext. Spool
           show_name: true
           icon: fas:arrow-right-to-bracket
-          show_state: false
           state_background: false
 # Phase 3: Tray assignment status + inline tray picker (shared include)
 - !include ../../spoolman_sync/dashboard_cards/tray_assignment_status_and_picker.yaml
@@ -506,5 +502,4 @@ cards:
           name: Load from Query String
           show_name: true
           icon: mdi:download
-          show_state: false
           state_background: false

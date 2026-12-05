@@ -16,7 +16,7 @@ cards:
           name: View
           icon: mdi:format-list-group
           show_name: true
-          show_state: true
+          state_content: state
           show_background: true
           fill_width: false
         - entity: input_select.filament_catalog_sort
@@ -24,7 +24,7 @@ cards:
           name: Sort
           icon: mdi:sort
           show_name: true
-          show_state: true
+          state_content: state
           show_background: true
           fill_width: false
         - entity: input_boolean.filament_catalog_compact_cards
@@ -32,7 +32,6 @@ cards:
           name: Compact
           icon: mdi:arrow-collapse
           show_name: true
-          show_state: false
           show_background: true
           fill_width: false
           state_background: ${(states['input_boolean.filament_catalog_compact_cards']?.state ?? 'off') === 'on'}
@@ -73,7 +72,7 @@ cards:
                 name: Scope
                 icon: mdi:view-grid
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_scope']?.state ?? 'In-Stock Spools') !== 'In-Stock Spools'}
                 state_color: ${(states['input_select.filament_catalog_filter_scope']?.state ?? 'In-Stock Spools') !== 'In-Stock Spools'}
@@ -83,7 +82,7 @@ cards:
                 name: Material
                 icon: mdi:flask-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_material']?.state ?? '') !== ((states['input_select.filament_catalog_filter_material']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_material']?.state ?? '') !== ((states['input_select.filament_catalog_filter_material']?.attributes?.options)?.[0] ?? '')}
@@ -93,7 +92,7 @@ cards:
                 name: Vendor
                 icon: mdi:factory
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_vendor']?.state ?? '') !== ((states['input_select.filament_catalog_filter_vendor']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_vendor']?.state ?? '') !== ((states['input_select.filament_catalog_filter_vendor']?.attributes?.options)?.[0] ?? '')}
@@ -103,7 +102,7 @@ cards:
                 name: Color
                 icon: mdi:palette-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_color']?.state ?? '') !== ((states['input_select.filament_catalog_filter_color']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_color']?.state ?? '') !== ((states['input_select.filament_catalog_filter_color']?.attributes?.options)?.[0] ?? '')}
@@ -113,7 +112,7 @@ cards:
                 name: Family
                 icon: mdi:format-color-fill
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_color_family']?.state ?? '') !== ((states['input_select.filament_catalog_filter_color_family']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_color_family']?.state ?? '') !== ((states['input_select.filament_catalog_filter_color_family']?.attributes?.options)?.[0] ?? '')}
@@ -126,7 +125,7 @@ cards:
                 name: Type
                 icon: mdi:shape-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_type']?.state ?? '') !== ((states['input_select.filament_catalog_filter_type']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_type']?.state ?? '') !== ((states['input_select.filament_catalog_filter_type']?.attributes?.options)?.[0] ?? '')}
@@ -136,7 +135,7 @@ cards:
                 name: Location
                 icon: mdi:map-marker
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_location']?.state ?? '') !== ((states['input_select.filament_catalog_filter_location']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_location']?.state ?? '') !== ((states['input_select.filament_catalog_filter_location']?.attributes?.options)?.[0] ?? '')}
@@ -146,7 +145,7 @@ cards:
                 name: Spool Type
                 icon: fapro:filament-2
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_spool_type']?.state ?? '') !== ((states['input_select.filament_catalog_filter_spool_type']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_spool_type']?.state ?? '') !== ((states['input_select.filament_catalog_filter_spool_type']?.attributes?.options)?.[0] ?? '')}
@@ -156,7 +155,7 @@ cards:
                 name: Clip Type
                 icon: mdi:paperclip
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_clip_type']?.state ?? '') !== ((states['input_select.filament_catalog_filter_clip_type']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_clip_type']?.state ?? '') !== ((states['input_select.filament_catalog_filter_clip_type']?.attributes?.options)?.[0] ?? '')}
@@ -169,7 +168,7 @@ cards:
                 name: Sealed
                 icon: mdi:package-variant-closed
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_sealed']?.state ?? '') !== ((states['input_select.filament_catalog_filter_sealed']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_sealed']?.state ?? '') !== ((states['input_select.filament_catalog_filter_sealed']?.attributes?.options)?.[0] ?? '')}
@@ -179,7 +178,7 @@ cards:
                 name: Desiccant
                 icon: mdi:water-alert
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_desiccant']?.state ?? '') !== ((states['input_select.filament_catalog_filter_desiccant']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_desiccant']?.state ?? '') !== ((states['input_select.filament_catalog_filter_desiccant']?.attributes?.options)?.[0] ?? '')}
@@ -189,7 +188,7 @@ cards:
                 name: Data Quality
                 icon: mdi:clipboard-alert-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_data_quality']?.state ?? '') !== ((states['input_select.filament_catalog_filter_data_quality']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_data_quality']?.state ?? '') !== ((states['input_select.filament_catalog_filter_data_quality']?.attributes?.options)?.[0] ?? '')}
@@ -202,7 +201,7 @@ cards:
                 name: Stock Threshold
                 icon: mdi:weight-gram
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: false
                 state_color: false
@@ -213,7 +212,7 @@ cards:
                 name: Stock Level
                 icon: mdi:archive-alert-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_stock_level']?.state ?? '') !== ((states['input_select.filament_catalog_filter_stock_level']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_stock_level']?.state ?? '') !== ((states['input_select.filament_catalog_filter_stock_level']?.attributes?.options)?.[0] ?? '')}
@@ -223,7 +222,7 @@ cards:
                 name: Inventory Rule
                 icon: mdi:playlist-check
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${(states['input_select.filament_catalog_filter_inventory_rule']?.state ?? '') !== ((states['input_select.filament_catalog_filter_inventory_rule']?.attributes?.options)?.[0] ?? '')}
                 state_color: ${(states['input_select.filament_catalog_filter_inventory_rule']?.state ?? '') !== ((states['input_select.filament_catalog_filter_inventory_rule']?.attributes?.options)?.[0] ?? '')}
@@ -233,7 +232,6 @@ cards:
                 name: Qty to Buy
                 icon: mdi:cart-plus
                 show_name: true
-                show_state: false
                 show_background: true
                 state_background: ${(states['input_boolean.filament_catalog_filter_qty_to_purchase']?.state ?? 'off') === 'on'}
                 state_color: ${(states['input_boolean.filament_catalog_filter_qty_to_purchase']?.state ?? 'off') === 'on'}
@@ -301,7 +299,7 @@ cards:
           name: Matches
           icon: mdi:counter
           show_name: true
-          show_state: true
+          state_content: state
           styles: >-
             ${(() => {
               const active = ['input_select.filament_catalog_filter_scope','input_select.filament_catalog_filter_material','input_select.filament_catalog_filter_vendor','input_select.filament_catalog_filter_color','input_select.filament_catalog_filter_color_family','input_select.filament_catalog_filter_type','input_select.filament_catalog_filter_location','input_select.filament_catalog_filter_spool_type','input_select.filament_catalog_filter_clip_type','input_select.filament_catalog_filter_inventory_rule','input_select.filament_catalog_filter_stock_level','input_select.filament_catalog_filter_sealed','input_select.filament_catalog_filter_desiccant','input_select.filament_catalog_filter_data_quality'].some((id) => {
@@ -388,7 +386,6 @@ cards:
               icon: mdi:view-grid
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -408,7 +405,6 @@ cards:
               icon: mdi:flask-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -428,7 +424,6 @@ cards:
               icon: mdi:factory
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -448,7 +443,6 @@ cards:
               icon: mdi:palette-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -468,7 +462,6 @@ cards:
               icon: mdi:format-color-fill
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -488,7 +481,6 @@ cards:
               icon: mdi:shape-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -508,7 +500,6 @@ cards:
               icon: mdi:map-marker
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -528,7 +519,6 @@ cards:
               icon: fapro:filament-2
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -548,7 +538,6 @@ cards:
               icon: mdi:paperclip
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -568,7 +557,6 @@ cards:
               icon: mdi:playlist-check
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -588,7 +576,6 @@ cards:
               icon: mdi:cart-plus
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -606,7 +593,6 @@ cards:
               icon: mdi:archive-alert-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -626,7 +612,6 @@ cards:
               icon: mdi:package-variant-closed
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -646,7 +631,6 @@ cards:
               icon: mdi:water-alert
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -666,7 +650,6 @@ cards:
               icon: mdi:clipboard-alert-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -686,7 +669,6 @@ cards:
               icon: mdi:magnify-remove-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:

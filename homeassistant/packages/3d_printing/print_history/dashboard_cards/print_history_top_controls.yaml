@@ -357,7 +357,6 @@ card:
             icon: mdi:page-first
             show_icon: true
             show_name: false
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -369,7 +368,6 @@ card:
             icon: mdi:chevron-left
             show_icon: true
             show_name: false
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -387,7 +385,6 @@ card:
             icon: mdi:book-open-page-variant-outline
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -398,7 +395,7 @@ card:
             icon: mdi:counter
             show_icon: true
             show_name: true
-            show_state: true
+            state_content: state
             show_background: true
             state_background: false
             state_color: false
@@ -411,7 +408,7 @@ card:
               Prints / Page
             icon: mdi:format-list-numbered
             show_name: true
-            show_state: true
+            state_content: state
             show_background: true
             state_background: false
             tap_to_slide: true
@@ -420,7 +417,6 @@ card:
             icon: mdi:checkbox-multiple-blank-outline
             show_icon: true
             show_name: false
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -440,7 +436,7 @@ card:
               })()}
             show_icon: true
             show_name: true
-            show_state: true
+            state_content: state
             show_background: true
             fill_width: false
           - entity: input_boolean.print_history_show_images
@@ -449,7 +445,6 @@ card:
             icon: mdi:image-outline
             show_icon: true
             show_name: false
-            show_state: false
             show_background: true
             state_background: ${states['input_select.print_history_card_variant']?.state !== 'Media' && states['input_boolean.print_history_show_images']?.state === 'on'}
             state_color: ${states['input_select.print_history_card_variant']?.state !== 'Media' && states['input_boolean.print_history_show_images']?.state === 'on'}
@@ -460,7 +455,6 @@ card:
             icon: mdi:refresh
             show_icon: true
             show_name: false
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -470,7 +464,6 @@ card:
             icon: mdi:chevron-right
             show_icon: true
             show_name: false
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -482,7 +475,6 @@ card:
             icon: mdi:page-last
             show_icon: true
             show_name: false
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -500,7 +492,6 @@ card:
             icon: mdi:checkbox-multiple-marked-outline
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -509,7 +500,6 @@ card:
             icon: mdi:close
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -519,7 +509,6 @@ card:
             icon: mdi:select-all
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -531,7 +520,6 @@ card:
             icon: mdi:tag-multiple-outline
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -543,7 +531,6 @@ card:
             icon: mdi:folder-multiple-outline
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -555,7 +542,6 @@ card:
             icon: mdi:compare-horizontal
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -568,7 +554,6 @@ card:
             icon: mdi:star-circle-outline
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -580,7 +565,6 @@ card:
             icon: mdi:database-sync-outline
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:
@@ -592,7 +576,6 @@ card:
             icon: mdi:trash-can-outline
             show_icon: true
             show_name: true
-            show_state: false
             show_background: true
             fill_width: false
             tap_action:

@@ -184,7 +184,7 @@ catalog_filament_popup:
                                       name: 'Inventory Rule',
                                       icon: 'mdi:playlist-check',
                                       show_name: true,
-                                      show_state: true,
+                                      state_content: 'state',
                                       show_background: true,
                                       state_background: currentInventoryRule !== 'Not Defined',
                                       state_color: currentInventoryRule !== 'Not Defined',

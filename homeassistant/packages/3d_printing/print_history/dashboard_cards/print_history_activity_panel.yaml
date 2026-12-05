@@ -21,7 +21,7 @@ cards:
             ${window.innerWidth <= 720 ? '' : 'Metric'}
           icon: mdi:tune-variant
           show_name: true
-          show_state: true
+          state_content: state
           show_background: true
           fill_width: false
         - entity: sensor.bambuddy_print_history_browser_filtered
@@ -30,8 +30,7 @@ cards:
           icon: mdi:calendar-range
           show_icon: true
           show_name: false
-          show_attribute: true
-          attribute: >-
+          state_content: >-
             ${window.innerWidth <= 720
               ? 'activity_active_days_compact_label'
               : 'activity_active_days_label'}
@@ -74,8 +73,7 @@ cards:
             })()}
           show_icon: true
           show_name: false
-          show_attribute: true
-          attribute: >-
+          state_content: >-
             ${window.innerWidth <= 720
               ? 'activity_metric_total_compact_label'
               : 'activity_metric_total_label'}
@@ -90,7 +88,7 @@ cards:
           icon: mdi:calendar-check-outline
           show_icon: true
           show_name: false
-          show_state: true
+          state_content: state
           show_background: true
           fill_width: false
           tap_action:
@@ -105,7 +103,6 @@ cards:
           icon: mdi:calendar-remove-outline
           show_icon: true
           show_name: false
-          show_state: false
           show_background: true
           fill_width: false
           visibility:
@@ -128,7 +125,6 @@ cards:
               : 'mdi:chevron-down'}
           show_icon: true
           show_name: false
-          show_state: false
           show_background: true
           state_background: ${states['input_boolean.print_history_show_activity_heatmap']?.state === 'on'}
           state_color: ${states['input_boolean.print_history_show_activity_heatmap']?.state === 'on'}
