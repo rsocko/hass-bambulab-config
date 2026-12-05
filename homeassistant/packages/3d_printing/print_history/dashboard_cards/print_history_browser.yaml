@@ -48,9 +48,7 @@ cards:
         icon: mdi:archive-alert-outline
         show_icon: true
         show_name: false
-        show_state: false
-        show_attribute: true
-        attribute: limit_notice_chip_label
+        state_content: limit_notice_chip_label
         show_background: true
         fill_width: false
         tap_action:
@@ -76,7 +74,7 @@ cards:
         icon: mdi:calendar-range
         show_icon: true
         show_name: false
-        show_state: true
+        state_content: state
         show_background: true
         fill_width: false
         visibility:
@@ -88,14 +86,13 @@ cards:
         name: Sort
         icon: mdi:sort
         show_name: true
-        show_state: true
+        state_content: state
         show_background: true
         fill_width: false
       - name: Open Bambuddy
         icon: mdi:open-in-new
         show_icon: true
         show_name: false
-        show_state: false
         show_background: true
         fill_width: false
         tap_action:
@@ -118,7 +115,6 @@ cards:
         icon: mdi:cog-outline
         show_icon: true
         show_name: false
-        show_state: false
         show_background: true
         fill_width: false
         tap_action:
@@ -256,7 +252,7 @@ cards:
                 name: Status
                 icon: mdi:list-status
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_status']?.state !== (states['input_select.print_history_filter_status']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_status']?.state !== (states['input_select.print_history_filter_status']?.attributes?.options?.[0] ?? '')}
@@ -266,7 +262,7 @@ cards:
                 name: Enrichment
                 icon: mdi:database-search-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_enrichment_status']?.state !== (states['input_select.print_history_filter_enrichment_status']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_enrichment_status']?.state !== (states['input_select.print_history_filter_enrichment_status']?.attributes?.options?.[0] ?? '')}
@@ -276,7 +272,7 @@ cards:
                 name: Material
                 icon: mdi:flask-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_material']?.state !== (states['input_select.print_history_filter_material']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_material']?.state !== (states['input_select.print_history_filter_material']?.attributes?.options?.[0] ?? '')}
@@ -286,7 +282,7 @@ cards:
                 name: Duplicates
                 icon: mdi:content-copy
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_duplicates']?.state !== (states['input_select.print_history_filter_duplicates']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_duplicates']?.state !== (states['input_select.print_history_filter_duplicates']?.attributes?.options?.[0] ?? '')}
@@ -296,7 +292,7 @@ cards:
                 name: Printer
                 icon: mdi:printer-3d-nozzle
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_printer']?.state !== (states['input_select.print_history_filter_printer']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_printer']?.state !== (states['input_select.print_history_filter_printer']?.attributes?.options?.[0] ?? '')}
@@ -309,7 +305,7 @@ cards:
                 name: Designer
                 icon: mdi:palette-swatch-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_designer']?.state !== (states['input_select.print_history_filter_designer']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_designer']?.state !== (states['input_select.print_history_filter_designer']?.attributes?.options?.[0] ?? '')}
@@ -319,7 +315,7 @@ cards:
                 name: Archive Issue
                 icon: mdi:alert-circle-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_archive_error']?.state !== (states['input_select.print_history_filter_archive_error']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_archive_error']?.state !== (states['input_select.print_history_filter_archive_error']?.attributes?.options?.[0] ?? '')}
@@ -329,7 +325,7 @@ cards:
                 name: Project
                 icon: mdi:folder-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_project']?.state !== (states['input_select.print_history_filter_project']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_project']?.state !== (states['input_select.print_history_filter_project']?.attributes?.options?.[0] ?? '')}
@@ -339,7 +335,7 @@ cards:
                 name: Layer Height
                 icon: mdi:layers-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['input_select.print_history_filter_layer_height']?.state !== (states['input_select.print_history_filter_layer_height']?.attributes?.options?.[0] ?? '')}
                 state_color: ${states['input_select.print_history_filter_layer_height']?.state !== (states['input_select.print_history_filter_layer_height']?.attributes?.options?.[0] ?? '')}
@@ -349,7 +345,7 @@ cards:
                 name: Tag
                 icon: mdi:tag-outline
                 show_name: true
-                show_state: true
+                state_content: state
                 show_background: true
                 state_background: ${states['sensor.print_history_filter_tags_summary']?.state !== 'All'}
                 state_color: ${states['sensor.print_history_filter_tags_summary']?.state !== 'All'}
@@ -449,7 +445,6 @@ cards:
                 name: Favorites
                 icon: mdi:star
                 show_name: true
-                show_state: false
                 show_background: true
                 state_background: ${states['input_boolean.print_history_filter_favorites_only']?.state === 'on'}
                 state_color: ${states['input_boolean.print_history_filter_favorites_only']?.state === 'on'}
@@ -519,7 +514,7 @@ cards:
           name: Prints
           icon: mdi:counter
           show_name: true
-          show_state: true
+          state_content: state
           styles: >-
             ${(() => {
               const selectIds = ['input_select.print_history_filter_status','input_select.print_history_filter_archive_error','input_select.print_history_filter_enrichment_status','input_select.print_history_filter_material','input_select.print_history_filter_duplicates','input_select.print_history_filter_printer','input_select.print_history_filter_designer','input_select.print_history_filter_project','input_select.print_history_filter_layer_height'];
@@ -604,7 +599,6 @@ cards:
               icon: mdi:list-status
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -624,7 +618,6 @@ cards:
               icon: mdi:database-search-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -644,7 +637,6 @@ cards:
               icon: mdi:alert-remove-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -664,7 +656,6 @@ cards:
               icon: mdi:flask-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -684,7 +675,6 @@ cards:
               icon: mdi:content-copy
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -704,7 +694,6 @@ cards:
               icon: mdi:printer-3d-nozzle
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -724,7 +713,6 @@ cards:
               icon: mdi:palette-swatch-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -744,7 +732,6 @@ cards:
               icon: mdi:folder-remove-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -764,7 +751,6 @@ cards:
               icon: mdi:layers-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -784,7 +770,6 @@ cards:
               icon: mdi:tag-remove-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -800,7 +785,6 @@ cards:
               icon: mdi:star-off-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -818,7 +802,6 @@ cards:
               icon: mdi:magnify-remove-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -838,7 +821,6 @@ cards:
               icon: mdi:palette
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -858,7 +840,6 @@ cards:
               icon: mdi:calendar-remove-outline
               show_icon: true
               show_name: false
-              show_state: false
               show_background: true
               fill_width: false
               visibility:
@@ -877,7 +858,6 @@ cards:
               icon: mdi:filter-remove
               show_icon: true
               show_name: true
-              show_state: false
               show_background: >-
                 ${(() => {
                   const selectIds = ['input_select.print_history_filter_status','input_select.print_history_filter_archive_error','input_select.print_history_filter_enrichment_status','input_select.print_history_filter_material','input_select.print_history_filter_duplicates','input_select.print_history_filter_printer','input_select.print_history_filter_designer','input_select.print_history_filter_project','input_select.print_history_filter_layer_height'];

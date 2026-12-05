@@ -552,7 +552,7 @@ catalog_spool_popup:
                                 name: 'Inventory Rule',
                                 icon: 'mdi:playlist-check',
                                 show_name: true,
-                                show_state: true,
+                                state_content: 'state',
                                 show_background: true,
                                 state_background: currentInventoryRule !== 'Not Defined',
                                 state_color: currentInventoryRule !== 'Not Defined',
@@ -754,7 +754,7 @@ catalog_spool_popup:
                         name: 'Change Location',
                         icon: 'mdi:map-marker',
                         show_name: true,
-                        show_state: true,
+                        state_content: 'state',
                         fill_width: true,
                         show_background: true
                       }

@@ -13,7 +13,7 @@ sub_button:
     name: Screenshot Mode
     icon: mdi:eye-off
     show_name: false
-    show_state: true
+    state_content: state
     show_icon: true
     show_background: true
     state_background: false
@@ -30,7 +30,7 @@ sub_button:
     name: IP Address
     icon: mdi:ip-network
     show_name: false
-    show_state: true
+    state_content: state
     show_icon: true
     show_background: true
     state_background: false
@@ -43,7 +43,7 @@ sub_button:
     name: MQTT Mode
     icon: mdi:connection
     show_name: true
-    show_state: true
+    state_content: state
     show_icon: true
     show_background: true
     state_background: false
@@ -56,7 +56,7 @@ sub_button:
     name: SD Card Status
     icon: mdi:sd
     show_name: true
-    show_state: true
+    state_content: state
     show_icon: true
     show_background: true
     state_background: false
@@ -69,7 +69,7 @@ sub_button:
     name: Serial Number
     icon: mdi:barcode
     show_name: true
-    show_state: true
+    state_content: state
     show_icon: true
     show_background: true
     state_background: false
@@ -82,7 +82,7 @@ sub_button:
     name: Total Usage
     icon: mdi:timer
     show_name: true
-    show_state: true
+    state_content: state
     show_icon: true
     show_background: true
     state_background: false
@@ -95,7 +95,7 @@ sub_button:
     name: Wi-Fi Signal
     icon: mdi:wifi
     show_name: true
-    show_state: true
+    state_content: state
     show_icon: true
     show_background: true
     state_background: false
@@ -108,7 +108,7 @@ sub_button:
     name: Timelapse
     icon: mdi:video
     show_name: true
-    show_state: true
+    state_content: state
     show_icon: true
     show_background: true
     state_background: false

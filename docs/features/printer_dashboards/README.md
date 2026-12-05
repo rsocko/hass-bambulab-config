@@ -84,7 +84,7 @@ Each feature contributes dashboard cards — see feature-specific docs:
 1. **ha-bambulab-print_status-card** — Bambu Lab print status
 2. **ha-bambulab-ams-card** — AMS tray monitoring
 3. **ha-bambulab-spool-card** — Filament spool information
-4. **bubble-card** — Modern card design
+4. **bubble-card v3.4.3+** — Modern card design; dashboard YAML uses the v3.4 `state_content` configuration
 5. **mushroom** — Minimalist sensor cards
 6. **advanced-camera-card** — Enhanced camera viewing
 7. **config-template-card** — Dynamic card templates

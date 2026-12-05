@@ -27,7 +27,6 @@ card:
       icon: fapro:filament-2
       show_icon: true
       show_name: true
-      show_state: false
       show_background: true
       state_background: false
       state_color: false
@@ -48,7 +47,6 @@ card:
       icon: mdi:layers-triple
       show_icon: true
       show_name: true
-      show_state: false
       show_background: true
       state_background: false
       state_color: false
@@ -69,7 +67,6 @@ card:
       icon: mdi:weight-gram
       show_icon: true
       show_name: true
-      show_state: false
       show_background: true
       state_background: false
       state_color: false
@@ -92,7 +89,6 @@ card:
       icon: mdi:currency-usd
       show_icon: true
       show_name: true
-      show_state: false
       show_background: true
       state_background: false
       state_color: false
@@ -106,7 +102,6 @@ card:
       icon: mdi:chart-box-outline
       show_icon: true
       show_name: true
-      show_state: false
       show_background: true
       fill_width: false
       state_background: ${states['input_boolean.filament_catalog_show_insights']?.state === 'on'}
