@@ -154,9 +154,8 @@ sections:
       cameras_global:
         image:
           mode: camera
-          # Optional image shown until the selected camera snapshot is available.
-          # Place it under /config/www/ and uncomment the matching /local/ URL.
-          # url: /local/bambu-printer.jpg
+          # Temporary image shown until the selected camera snapshot is available.
+          url: /local/3d_printing/common/bambu-camera-placeholder.svg
       cameras:
         - camera_entity: camera.ntk_ryansoffice_3dprinter_camera
           title: Printer
@@ -177,7 +176,7 @@ sections:
             enabled: true
           resolution:
             enabled: true
-        style: none
+        style: popup
       performance:
         features:
           card_loading_effects: false

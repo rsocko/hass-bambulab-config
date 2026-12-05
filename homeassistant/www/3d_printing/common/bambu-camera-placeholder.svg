@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">3D printer camera loading</title>
+  <desc id="description">A dark printer-themed placeholder shown while a camera stream loads.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111814"/>
+      <stop offset="0.55" stop-color="#17221c"/>
+      <stop offset="1" stop-color="#0b100d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0" stop-color="#04ab43" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#04ab43" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#92a198" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <g transform="translate(590 185)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="12" y="12" width="396" height="390" rx="34" stroke="#d7e0da" stroke-opacity="0.9" stroke-width="18"/>
+    <path d="M72 92H348M92 92V298M328 92V298M92 298H328" stroke="#d7e0da" stroke-opacity="0.65" stroke-width="14"/>
+    <path d="M154 148H266L282 214H138L154 148Z" stroke="#04ab43" stroke-width="16"/>
+    <path d="M166 214V264H254V214M138 298H282" stroke="#04ab43" stroke-width="16"/>
+    <path d="M48 348H372" stroke="#d7e0da" stroke-opacity="0.65" stroke-width="14"/>
+    <circle cx="210" cy="350" r="13" fill="#04ab43" stroke="none"/>
+  </g>
+
+  <text x="800" y="690" fill="#f1f5f2" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="600" text-anchor="middle" letter-spacing="3">
+    3D PRINTER CAMERA
+  </text>
+  <text x="800" y="758" fill="#aebbb3" font-family="Arial, Helvetica, sans-serif" font-size="30" text-anchor="middle" letter-spacing="2">
+    CONNECTING TO LIVE VIEW...
+  </text>
+  <rect x="655" y="810" width="290" height="8" rx="4" fill="#d7e0da" fill-opacity="0.16"/>
+  <rect x="655" y="810" width="112" height="8" rx="4" fill="#04ab43"/>
+</svg>
