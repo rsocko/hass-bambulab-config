@@ -151,6 +151,12 @@ sections:
         style: simple
         custom_power: switch.sonoff_10018b4baf
     - type: custom:advanced-camera-card
+      card_mod:
+        style: |
+          ha-card {
+            --advanced-camera-card-button-color: #ffffff;
+            --advanced-camera-card-button-background: rgba(0, 0, 0, 0.68);
+          }
       cameras_global:
         image:
           mode: camera
@@ -248,7 +254,8 @@ sections:
           builtin: true
           wheel: true
           next_previous:
-            style: icons
+            style: chevrons
+            size: 56
           thumbnails:
             mode: none
         display: {}
