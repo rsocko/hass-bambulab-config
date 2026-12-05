@@ -323,6 +323,16 @@ class TestWorkflowIntegration:
         assert "success_rate" in content.lower()
         assert "filament" in content.lower()
 
+    def test_slicer_wizard_closes_popup_on_current_browser_only(self):
+        card_path = Path(
+            "homeassistant/www/3d_printing/model_catalog/slicer-wizard-card.js"
+        )
+
+        content = card_path.read_text(encoding="utf-8")
+
+        assert '_fireBrowserModEvent("browser_mod.close_popup", {})' in content
+        assert 'callService("browser_mod", "close_popup"' not in content
+
 
 class TestErrorHandling:
     """Test error handling in HA integration."""

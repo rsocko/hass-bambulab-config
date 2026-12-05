@@ -17,15 +17,24 @@
  * 
  * Or directly from model detail:
  * ```
- * await hass.callService('browser_mod', 'popup', {
- *   title: `Slice ${modelName}`,
- *   size: 'wide',
- *   content: {
- *     type: 'custom:slicer-wizard-card',
- *     model_ref: modelRef,
- *     model_entity: modelEntity
+ * element.dispatchEvent(new CustomEvent('ll-custom', {
+ *   bubbles: true,
+ *   composed: true,
+ *   detail: {
+ *     browser_mod: {
+ *       service: 'browser_mod.popup',
+ *       data: {
+ *         title: `Slice ${modelName}`,
+ *         size: 'wide',
+ *         content: {
+ *           type: 'custom:slicer-wizard-card',
+ *           model_ref: modelRef,
+ *           model_entity: modelEntity
+ *         }
+ *       }
+ *     }
  *   }
- * });
+ * }));
  * ```
  */
 
@@ -2162,14 +2171,6 @@
       } catch (error) {
         console.warn("Failed to dispatch browser_mod close event:", error);
       }
-
-      if (!this._hass) {
-        return;
-      }
-
-      this._hass.callService("browser_mod", "close_popup", {}).catch((error) => {
-        console.warn("Failed to close popup via service fallback:", error);
-      });
     }
 
     _handleOpenArchiveSearch(url) {

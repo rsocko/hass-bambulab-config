@@ -2746,6 +2746,14 @@ class TestPrintHistoryTagEditorCard(unittest.TestCase):
         self.assertIn('.related-confidence-group.high{border-color:rgba(46,125,50,0.24);', script)
         self.assertIn('.compare-table{width:100%;min-width:520px;border-collapse:collapse;}', script)
 
+    def test_archive_actions_card_closes_popup_on_current_browser_only(self):
+        script = (
+            ROOT / "homeassistant" / "www" / "3d_printing" / "print_history" / "print-history-archive-actions-card.js"
+        ).read_text("utf-8")
+
+        self.assertIn('this._fireBrowserModEvent("browser_mod.close_popup", {});', script)
+        self.assertNotIn('callService("browser_mod", "close_popup"', script)
+
     def test_archive_actions_card_routes_metadata_correction_through_repair_chooser(self):
         script = (
             ROOT / "homeassistant" / "www" / "3d_printing" / "print_history" / "print-history-archive-actions-card.js"

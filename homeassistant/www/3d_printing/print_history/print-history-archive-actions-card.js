@@ -1667,12 +1667,10 @@ class PrintHistoryArchiveActionsCard extends HTMLElement {
       project_id: archive && archive.project_id != null ? archive.project_id : "",
     });
 
-    if (this._hass && typeof this._hass.callService === "function") {
-      try {
-        await this._hass.callService("browser_mod", "close_popup", {});
-      } catch (_error) {
-        // Ignore popup-close failures and still navigate.
-      }
+    try {
+      this._fireBrowserModEvent("browser_mod.close_popup", {});
+    } catch (_error) {
+      // Ignore popup-close failures and still navigate.
     }
     this._openWindow(navigationUrl, "_self");
   }
@@ -2467,7 +2465,7 @@ class PrintHistoryArchiveActionsCard extends HTMLElement {
       });
       this._busy = false;
       this._busyContext = "";
-      await this._hass.callService("browser_mod", "close_popup", {});
+      this._fireBrowserModEvent("browser_mod.close_popup", {});
     } catch (error) {
       this._busy = false;
       this._busyContext = "";
