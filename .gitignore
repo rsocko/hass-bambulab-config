@@ -1,7 +1,5 @@
 # Environment variables (secrets)
 .env
-# OpenTodo's checked-in template contains non-secret defaults only.
-!homelab/opentodo/.env
 
 # Local scratch and one-off generated run outputs
 tmp/
