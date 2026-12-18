@@ -1,0 +1,38 @@
+services:
+  opentodo:
+    image: ghcr.io/opentodoapp/opentodo:${OPENTODO_IMAGE_TAG:-stable}
+    container_name: opentodo
+    restart: unless-stopped
+    environment:
+      OPENTODO_ADDR: ":8080"
+      OPENTODO_DATA_DIR: /data
+      OPENTODO_BASE_URL: "https://${OPENTODO_HOSTNAME:-opentodo.socko.us}"
+      OPENTODO_ALLOW_SIGNUP: "true"
+      OPENTODO_SETUP_CODE: "off"
+    volumes:
+      - opentodo_data:/data
+    networks:
+      - traefik
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.opentodo.rule=Host(`${OPENTODO_HOSTNAME:-opentodo.socko.us}`)"
+      - "traefik.http.routers.opentodo.entrypoints=web"
+      - "traefik.http.routers.opentodo.middlewares=compression@file,security-headers@file"
+      - "traefik.http.routers.opentodo.service=opentodo"
+      - "traefik.http.services.opentodo.loadbalancer.server.port=8080"
+      - "traefik.docker.network=traefik"
+    healthcheck:
+      test: ["CMD", "/opentodo", "healthcheck"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  opentodo_data:
+
+networks:
+  traefik:
+    external: true
